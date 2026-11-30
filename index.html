@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Domain & Web Hosting</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #172033;
+      background: #f4f7fb;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 64px 20px;
+      text-align: center;
+      color: white;
+      background: linear-gradient(135deg, #174ea6, #7138b5);
+    }
+
+    header h1 {
+      margin: 0 0 12px;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+    }
+
+    header p {
+      max-width: 650px;
+      margin: auto;
+      font-size: 1.1rem;
+    }
+
+    main {
+      width: min(1000px, 92%);
+      margin: 36px auto;
+    }
+
+    section {
+      margin-bottom: 28px;
+      padding: 26px;
+      border-radius: 14px;
+      background: white;
+      box-shadow: 0 5px 20px #17203312;
+    }
+
+    h2 { margin-top: 0; color: #174ea6; }
+
+    .records {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .record {
+      padding: 16px;
+      border: 1px solid #e1e8f0;
+      border-radius: 10px;
+    }
+
+    .record h3 { margin: 0 0 6px; }
+
+    footer {
+      padding: 24px;
+      text-align: center;
+      color: #596579;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Domain & Web Hosting</h1>
+    <p>A short guide to domains, DNS records, web hosting, and secure connections.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>What is a domain?</h2>
+      <p>
+        A domain name is an easy-to-remember address for a website.
+        DNS translates that name into information computers use to find the website.
+      </p>
+      <p><strong>Project domain:</strong> 263106ivsb.me</p>
+    </section>
+
+    <section>
+      <h2>Common DNS records</h2>
+      <div class="records">
+        <article class="record">
+          <h3>A</h3>
+          <p>Points a domain name to an IPv4 address.</p>
+        </article>
+        <article class="record">
+          <h3>AAAA</h3>
+          <p>Points a domain name to an IPv6 address.</p>
+        </article>
+        <article class="record">
+          <h3>CNAME</h3>
+          <p>Makes one domain name an alias of another.</p>
+        </article>
+        <article class="record">
+          <h3>MX</h3>
+          <p>Shows which mail servers receive email for a domain.</p>
+        </article>
+        <article class="record">
+          <h3>TXT</h3>
+          <p>Stores text used for verification and other settings.</p>
+        </article>
+        <article class="record">
+          <h3>NS</h3>
+          <p>Identifies the name servers that manage a domain’s DNS records.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Hosting and HTTPS</h2>
+      <p>
+        Web hosting stores a website’s files and makes them available online.
+        HTTPS encrypts the connection between the website and its visitors.
+      </p>
+      <p>
+        This page is published with GitHub Pages and connected to a custom domain.
+      </p>
+    </section>
+  </main>
+
+  <footer>Domain and web-hosting project</footer>
+</body>
+</html>
